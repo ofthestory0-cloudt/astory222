@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080808" />
+  <meta name="description" content="An Unfinished Story — a personal story created by RITESH.FRX." />
+  <title>An Unfinished Story | Anshika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader"><span class="loader-mark">01</span><p>A story, quietly unfolding.</p><div class="loader-line"><i></i></div></div>
+  <div class="grain"></div><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#page-1" aria-label="Back to beginning">RITESH<span>.FRX</span></a>
+    <div class="top-progress"><span id="progressText">01 / 18</span><div><i id="progressBar"></i></div></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open page menu"><span></span><span></span></button>
+  </header>
+  <nav class="page-menu" id="pageMenu" aria-label="Story pages">
+    <div class="menu-head"><span>THE STORY · 01</span><button id="menuClose" aria-label="Close menu">×</button></div>
+    <div id="menuLinks"></div>
+  </nav>
+
+  <main id="story">
+    <section class="story-page hero active" id="page-1" data-title="The Introduction">
+      <div class="hero-orbit"></div><p class="eyebrow">A PERSONAL STORY · 001</p>
+      <p class="small-kicker">For someone named</p><h1>Hey, <em>Anshika...</em></h1>
+      <p class="lead">There's a little story I always wanted to tell.</p>
+      <button class="primary-btn next-btn">Enter my world <span>↗</span></button>
+      <div class="hero-foot"><span>SCROLL TO BEGIN</span><span>AN UNFINISHED STORY</span></div>
+      <span class="hero-stamp">01<br><i>little<br>universe</i></span>
+    </section>
+
+    <section class="story-page split-page" id="page-2" data-title="Where It Started">
+      <div class="page-number">02 <i>— 18</i></div><p class="eyebrow">THE BEGINNING</p>
+      <h2>Some stories begin<br><em>without a warning.</em></h2>
+      <div class="narrow-copy"><p>Sometimes, nothing extraordinary happens. No perfect scene, no planned moment. Just an ordinary day, a familiar place, and someone who slowly becomes difficult to forget.</p><p>I don't want to pretend that I remember every detail like a film. I only know that, somewhere along the way, you became a thought I kept returning to.</p></div>
+      <button class="text-btn next-btn">Continue <span>→</span></button>
+    </section>
+
+    <section class="story-page name-page" id="page-3" data-title="Her Name">
+      <div class="page-number">03 <i>— 18</i></div><p class="eyebrow">JUST A NAME, AND YET...</p>
+      <h2 class="name-reveal">Anshika<span>.</span></h2>
+      <p class="quote-large">Some names are just names to the world.<br>But sometimes, one name quietly becomes<br><em>your favourite thought.</em></p>
+      <button class="text-btn next-btn">Keep reading <span>→</span></button>
+    </section>
+
+    <section class="story-page" id="page-4" data-title="Little Moments">
+      <div class="page-number">04 <i>— 18</i></div><p class="eyebrow">THE LITTLE THINGS</p>
+      <h2>Not every memory<br><em>needs a photograph.</em></h2>
+      <p class="section-intro">Add your own real memories here. Keep only moments that actually happened.</p>
+      <div class="memory-grid">
+        <article class="memory-card" contenteditable="true"><span>01 / A MOMENT</span><h3>A moment worth keeping</h3><p>Write a real memory here...</p></article>
+        <article class="memory-card" contenteditable="true"><span>02 / A DETAIL</span><h3>A little detail</h3><p>Something small you remember...</p></article>
+        <article class="memory-card" contenteditable="true"><span>03 / A FEELING</span><h3>An ordinary day</h3><p>A day that felt a little different...</p></article>
+      </div>
+      <button class="text-btn next-btn">Next chapter <span>→</span></button>
+    </section>
+
+    <section class="story-page" id="page-5" data-title="The Memory Album">
+      <div class="page-number">05 <i>— 18</i></div><p class="eyebrow">THE MEMORY ALBUM</p>
+      <h2>A few frames,<br><em>if you ever want to add them.</em></h2>
+      <p class="section-intro">Choose photos from your device. They stay in this browser and are not uploaded anywhere.</p>
+      <label class="upload-btn">＋ Add photos<input id="photoInput" type="file" accept="image/*" multiple hidden></label>
+      <div class="gallery" id="gallery"><div class="gallery-empty"><span>✳</span><p>Your memories will appear here.</p></div></div>
+      <button class="text-btn next-btn">Continue <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page" id="page-6" data-title="The Most Beautiful Choice">
+      <div class="page-number">06 <i>— 18</i></div><p class="eyebrow">A THOUGHT I KEPT</p><span class="poem-index">01</span>
+      <h2>The most beautiful<br><em>choice.</em></h2>
+      <div class="poem-text"><p>The most beautiful thing I have ever done for you<br>was choosing you.</p><p>Sometimes, I could not choose myself.<br>I take forever to trust.</p><p>But when I chose you, I could hardly believe myself.<br>Amongst a thousand people, I chose no one but you.</p></div>
+      <button class="text-btn next-btn">Next poem <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page" id="page-7" data-title="The Truth in My Eyes">
+      <div class="page-number">07 <i>— 18</i></div><p class="eyebrow">A THOUGHT I KEPT</p><span class="poem-index">02</span>
+      <h2>The truth in<br><em>my eyes.</em></h2>
+      <div class="poem-text"><p>And the truth is in my eyes:<br>you'll always be a work of art.</p><p>I'll look at you like a masterpiece<br>hung quietly in a gallery.</p><p>The world was lucky to have you,<br>and I was lucky enough to admire you in this lifetime.</p><p>The world may call you by your name,<br>but I'll always call you mine.</p><p>And in every lifetime, every universe,<br>even in the one where we are strangers again,<br>I hope my eyes find you first,<br>so I get to fall for you all over again.</p></div>
+      <button class="text-btn next-btn">Next poem <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page" id="page-8" data-title="If It Is Written">
+      <div class="page-number">08 <i>— 18</i></div><p class="eyebrow">A THOUGHT I KEPT</p><span class="poem-index">03</span>
+      <h2>If it's<br><em>written.</em></h2>
+      <div class="poem-text"><p>If it's written, we will meet for sure.<br>If it's not, I'll still look for you in my destiny,<br>because there is no going back.</p></div>
+      <button class="text-btn next-btn">Next poem <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page" id="page-9" data-title="Deep Black Like Darkwood">
+      <div class="page-number">09 <i>— 18</i></div><p class="eyebrow">A THOUGHT I KEPT</p><span class="poem-index">04</span>
+      <h2>Deep black<br><em>like darkwood.</em></h2>
+      <div class="poem-text"><p>It's not about her cheeks,<br>it's not about her thighs.<br>It's about her eyes.</p><p>Deep black like darkwood,<br>a thousand stories, yet I misunderstood.</p><p>She passed by me; I called it fate.<br>She moved ahead; I chose to wait.</p><p>Now she's gone, might be gone for good,<br>still I'm feeling something for her eyes,<br>like darkwood.</p></div>
+      <button class="text-btn next-btn">Next poem <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page new-poem" id="page-10" data-title="Somewhere Between a Glance">
+      <div class="page-number">10 <i>— 18</i></div><p class="eyebrow">A NEW THOUGHT · WRITTEN FOR THIS STORY</p><span class="poem-index">05</span>
+      <h2>Somewhere between<br><em>a glance.</em></h2>
+      <div class="poem-text"><p>I don't know when you became someone<br>I look for in every crowd.</p><p>I only know that even an ordinary day<br>feels a little different<br>when you're around.</p></div>
+      <button class="text-btn next-btn">One more poem <span>→</span></button>
+    </section>
+
+    <section class="story-page poem-page new-poem" id="page-11" data-title="Before You Know">
+      <div class="page-number">11 <i>— 18</i></div><p class="eyebrow">A NEW THOUGHT · WRITTEN FOR THIS STORY</p><span class="poem-index">06</span>
+      <h2>Before you<br><em>know.</em></h2>
+      <div class="poem-text"><p>I don't know what tomorrow<br>has written for us.</p><p>I just wanted you to know<br>that somewhere in my quiet world,<br>you became a beautiful thought.</p></div>
+      <button class="text-btn next-btn">Continue the story <span>→</span></button>
+    </section>
+
+    <section class="story-page" id="page-12" data-title="Unsent Messages">
+      <div class="page-number">12 <i>— 18</i></div><p class="eyebrow">WORDS THAT STAYED QUIET</p>
+      <h2>Things I never<br><em>said out loud.</em></h2>
+      <p class="section-intro">Tap a note to read it. Each one can be edited in the code later.</p>
+      <div class="message-list">
+        <button class="message-card" data-message="Sometimes silence carries more feelings than words ever could."><span>NOTE 01</span><b>A little silence</b><i>↗</i></button>
+        <button class="message-card" data-message="My heart chose you, but yours never noticed."><span>NOTE 02</span><b>The truth I kept</b><i>↗</i></button>
+        <button class="message-card" data-message="I had so many things to say, but somehow silence always won."><span>NOTE 03</span><b>Unsent words</b><i>↗</i></button>
+      </div>
+      <button class="text-btn next-btn">Open the letter <span>→</span></button>
+    </section>
+
+    <section class="story-page letter-page" id="page-13" data-title="The Letter">
+      <div class="page-number">13 <i>— 18</i></div><p class="eyebrow">A LETTER, FROM ME TO YOU</p>
+      <h2>Dear <em>Anshika,</em></h2>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope"><div class="envelope-flap"></div><div class="envelope-seal">01</div><div class="envelope-label">A letter for you</div></div>
+        <button class="primary-btn" id="openLetter">Open letter <span>↗</span></button>
+      </div>
+      <article class="letter-content" id="letterContent" aria-live="polite">
+        <button class="letter-close" id="closeLetter" aria-label="Close letter">×</button>
+        <p id="typedLetter"></p>
+      </article>
+      <button class="text-btn next-btn">Next chapter <span>→</span></button>
+    </section>
+
+    <section class="story-page" id="page-14" data-title="If Time Could Pause">
+      <div class="page-number">14 <i>— 18</i></div><p class="eyebrow">A MOMENT OUTSIDE OF TIME</p>
+      <div class="pause-stars"></div>
+      <h2>If I could pause<br><em>one moment...</em></h2>
+      <p class="quote-large">I wouldn't ask for forever.<br>I'd just keep one beautiful moment<br><em>a little longer.</em></p>
+      <button class="text-btn next-btn">Keep going <span>→</span></button>
+    </section>
+
+    <section class="story-page" id="page-15" data-title="A Thousand Little Thoughts">
+      <div class="page-number">15 <i>— 18</i></div><p class="eyebrow">LITTLE THOUGHTS</p>
+      <h2>A thousand little<br><em>thoughts.</em></h2>
+      <div class="quote-wall">
+        <blockquote>Some people stay in your thoughts without knowing.</blockquote>
+        <blockquote>Not every beautiful story needs to become a relationship.</blockquote>
+        <blockquote>I never expected a fairytale. I just wanted to be honest.</blockquote>
+        <blockquote>Some memories are quiet, but they stay.</blockquote>
+        <blockquote>Even unspoken feelings can be real.</blockquote>
+      </div>
+      <button class="text-btn next-btn">Look up <span>→</span></button>
+    </section>
+
+    <section class="story-page sky-page" id="page-16" data-title="The Starry Sky">
+      <div class="page-number">16 <i>— 18</i></div><p class="eyebrow">A LITTLE UNIVERSE · 01</p>
+      <h2>Somewhere under<br><em>the same sky.</em></h2>
+      <p class="section-intro">Choose a star. Each one holds a small thought.</p>
+      <div class="star-field" id="starField" aria-label="Interactive star field"></div>
+      <div class="star-thought" id="starThought">Tap any star to reveal a thought.</div>
+      <button class="text-btn next-btn">One last chapter <span>→</span></button>
+    </section>
+
+    <section class="story-page final-feeling" id="page-17" data-title="Nothing Expected">
+      <div class="page-number">17 <i>— 18</i></div><p class="eyebrow">NO EXPECTATIONS. JUST HONESTY.</p>
+      <div class="heart-glow" id="heartGlow">♡</div>
+      <h2>Nothing expected.<br><em>Nothing demanded.</em></h2>
+      <p class="narrow-copy">I will wait for you because honestly, I don't want anyone else.</p>
+      <p class="narrow-copy softer">But this is only my feeling, not a promise you have to carry. Your happiness matters, even if your path takes you somewhere else.</p>
+      <button class="text-btn next-btn">The final page <span>→</span></button>
+    </section>
+
+    <section class="story-page end-page" id="page-18" data-title="The End Credits">
+      <p class="eyebrow">THE END... OR MAYBE NOT</p><span class="end-number">01</span>
+      <h2>An Unfinished<br><em>Story.</em></h2>
+      <p class="end-copy">Maybe this story doesn't have the ending I once imagined.<br>And that's okay.</p>
+      <p class="end-quote">Some stories remain unfinished,<br>but that doesn't mean they were meaningless.</p>
+      <div class="credits">CREATED WITH FEELINGS BY<br><strong>RITESH.FRX</strong></div>
+      <button class="primary-btn" id="backToStart">Back to the beginning <span>↗</span></button>
+      <div class="music-controls">
+        <button id="musicToggle" aria-label="Play or pause music">♫ <span>Play music</span></button>
+        <label class="volume-label">Volume <input id="volumeControl" type="range" min="0" max="1" step=".05" value=".35"></label>
+        <button id="muteToggle" aria-label="Mute music">Mute</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom-nav">
+    <button id="prevPage" disabled>← <span>Back</span></button>
+    <span class="bottom-mark">01 <i>·</i> 18</span>
+    <button id="nextPage"> <span>Next</span> →</button>
+  </footer>
+
+  <div class="modal" id="messageModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="eyebrow">A NOTE FOR YOU</span><p id="modalText"></p><span class="modal-mark">01</span></div>
+  </div>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt="Selected memory"></div>
+  <audio id="backgroundMusic" src="assets/music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
